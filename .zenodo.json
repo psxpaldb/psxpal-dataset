@@ -1,0 +1,15 @@
+{
+  "title": "PSX PAL Database: PAL PlayStation release variants",
+  "upload_type": "dataset",
+  "version": "2026.12",
+  "publication_date": "2026-12-01",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "creators": [{"name": "PSX PAL Database"}],
+  "description": "<p>One row per physical PAL PlayStation 1 release variant: 5,644 variants of 1,466 games with serial, EAN barcode, case type, hologram, release type, stickers, paperwork, languages and countries. Photographs and release dates are not included. Browse the same data with photographs at https://www.psxpaldb.com/.</p>",
+  "keywords": ["PlayStation", "PS1", "PAL", "video game preservation", "EAN", "release variants"],
+  "related_identifiers": [
+    {"identifier": "https://www.psxpaldb.com/dataset/", "relation": "isDescribedBy", "scheme": "url"}
+  ]
+}
